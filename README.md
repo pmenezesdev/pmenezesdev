@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>Pedro Menezes</b> · A Programmer and TTRPG lover💻🎲</p>
-<p align="center"><a href="mailto:plmdob@gmail.com"><img src="./assets/links/email.svg" alt="pmenezesdev@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/pmenezesdev/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/pmenezesdev/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
 #### Telemetry
 
